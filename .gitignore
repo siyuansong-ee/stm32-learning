@@ -8,6 +8,9 @@ Listings/
 *.dep
 *.axf
 *.hex
+*.map
+*.sct
+*.lst
 *.htm
 *.bak
 *.log
